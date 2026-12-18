@@ -1,0 +1,7 @@
+$CAP — dogwifcap
+
+1) Urca in repo (in radacina, NU intr-un folder):
+   - index.html   (~10 MB, are totul inclus: 3D, video, poze)
+   - config.js    (aici pui CA si link-urile)
+2) Sterge din repo index.html-ul vechi si folderul assets (nu mai trebuie).
+3) Commit, asteapta 1-2 minute, apoi Ctrl+F5 pe site.
